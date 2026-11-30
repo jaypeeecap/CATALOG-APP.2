@@ -27,7 +27,8 @@ const List<Product> sampleProducts = [
     name: 'Wireless Mouse',
     price: 599,
     category: 'Accessories',
-    imagePath: 'https://picsum.photos/seed/p1/600/600',
+    imagePath:
+        'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnIsfy1C2PhLA8hJXmNZAc1Pywi25mlmZyaGMIRzkntw&s=10',
     description:
         'Compact wireless mouse with a quiet click and long battery life.',
   ),
@@ -36,7 +37,8 @@ const List<Product> sampleProducts = [
     name: 'Mechanical Keyboard',
     price: 2499,
     category: 'Accessories',
-    imagePath: 'https://picsum.photos/seed/p2/600/600',
+    imagePath:
+        'https://d1q3zw97enxzq2.cloudfront.net/images/K65_PLUS_WIRELESS_14.width-1000.bgcolor-000.format-webp.webp',
     description: 'Tactile mechanical keyboard with backlit keys.',
   ),
   Product(
@@ -44,7 +46,7 @@ const List<Product> sampleProducts = [
     name: 'USB-C Hub',
     price: 1299,
     category: 'Accessories',
-    imagePath: 'https://picsum.photos/seed/p3/600/600',
+    imagePath: 'https://m.media-amazon.com/images/I/71Z9T0VgGyL.jpg',
     description: '6-in-1 hub with HDMI, USB 3.0, and SD card reader.',
   ),
   Product(
@@ -52,7 +54,8 @@ const List<Product> sampleProducts = [
     name: 'Laptop Stand',
     price: 899,
     category: 'Furniture',
-    imagePath: 'https://picsum.photos/seed/p4/600/600',
+    imagePath:
+        'https://images-na.ssl-images-amazon.com/images/I/71cnkzw9ORL.jpg',
     description: 'Adjustable aluminum stand for better posture.',
   ),
   Product(
@@ -60,7 +63,8 @@ const List<Product> sampleProducts = [
     name: 'Desk Lamp',
     price: 749,
     category: 'Furniture',
-    imagePath: 'https://picsum.photos/seed/p5/600/600',
+    imagePath:
+        'https://www.ikea.com/lv/en/images/products/roedflik-desk-lamp-light-beige__1327054_pe944348_s5.jpg?f=s',
     description: 'LED lamp with three brightness levels.',
   ),
   Product(
@@ -68,7 +72,8 @@ const List<Product> sampleProducts = [
     name: 'Bluetooth Speaker',
     price: 1599,
     category: 'Audio',
-    imagePath: 'https://picsum.photos/seed/p6/600/600',
+    imagePath:
+        'https://i.rtings.com/assets/pages/bKL4AtS9/best-portable-bluetooth-speakers-20231026-medium.jpg?format=auto',
     description: 'Portable speaker with deep bass and 12-hour battery.',
   ),
   Product(
@@ -76,7 +81,8 @@ const List<Product> sampleProducts = [
     name: 'Headphones',
     price: 1999,
     category: 'Audio',
-    imagePath: 'https://picsum.photos/seed/p7/600/600',
+    imagePath:
+        r'https://sony.scene7.com/is/image/sonyglobalsolutions/1000X_THE_COLLEXION_PT_M?$toutMobile$&fmt=png-alpha',
     description: 'Over-ear headphones with noise isolation.',
   ),
   Product(
@@ -84,7 +90,8 @@ const List<Product> sampleProducts = [
     name: 'Webcam 1080p',
     price: 1199,
     category: 'Accessories',
-    imagePath: 'https://picsum.photos/seed/p8/600/600',
+    imagePath:
+        'https://ecommerce.datablitz.com.ph/cdn/shop/files/eng_pl_Ugreen-CM678-USB-HD-Webcam-Gray-159932_8.jpg?v=1768213085&width=1300',
     description: 'Full HD webcam with built-in microphone.',
   ),
 ];
